@@ -1,7 +1,6 @@
 # Simulação da Copa do Mundo 2026
 
-Projeto desenvolvido como teste técnico para vaga de estágio na Mundivox.
-Simula a fase eliminatória da Copa do Mundo 2026, desde as oitavas de final até a definição do campeão.
+Projeto desenvolvido simula a fase eliminatória da Copa do Mundo 2026, desde as oitavas de final até a definição do campeão.
 
 ---
 
@@ -28,6 +27,19 @@ testecopa2026/
 │
 └── README.md
 ```
+---
+
+## Como executar
+
+1. Certifique-se de ter o Python 3 instalado
+2. Clone o repositório ou baixe os arquivos
+3. Abra o terminal na pasta do projeto
+4. Execute o comando:
+
+python main.py
+
+O programa vai simular toda a Copa e salvar os dados no arquivo copa2026.db
+
 ---
 
 ## Banco de dados
