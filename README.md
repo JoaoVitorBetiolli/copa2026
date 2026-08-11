@@ -49,7 +49,7 @@ O banco copa2026.db é criado automaticamente ao rodar o projeto.
 Os scripts SQL estão na pasta sql/:
 - criar_tabelas.sql → estrutura das tabelas
 - inserir_dados.sql → exemplo de dados da simulação
-- consultas.sql → consultas para responder as perguntas do teste
+- consultas.sql → consultas para análise dos resultados da simulação
 
 ---
 
@@ -66,23 +66,3 @@ Os scripts SQL estão na pasta sql/:
 
 - Os resultados são aleatórios a cada execução
 - Em caso de empate, o vencedor é decidido por pênaltis (sorteio)
-- Rodar o main.py mais de uma vez duplica os dados no banco — delete o arquivo copa2026.db antes de rodar novamente
-
----
-
-## Dificuldades encontradas
-
-### Dados duplicados no banco
-A principal dificuldade foi perceber que rodar o main.py mais de uma vez
-duplicava os dados no banco de dados. A solução encontrada foi deletar o
-arquivo copa2026.db manualmente antes de rodar novamente. Em uma próxima
-versão, implementaria uma lógica para limpar as tabelas automaticamente
-antes de cada execução, sem precisar deletar o arquivo.
-
-### Consultas SQL
-Por nunca ter trabalhado com SQL antes, as consultas foram o maior desafio
-do projeto. Entender como usar GROUP BY, ORDER BY e UNION ALL para
-juntar os gols marcados e sofridos de cada time exigiu bastante pesquisa e
-tentativa e erro. Caso tivesse mais tempo, tentaria criar um arquivo Python
-separado para executar as consultas e exibir os resultados automaticamente
-no terminal.

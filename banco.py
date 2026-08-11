@@ -9,6 +9,11 @@ def criar_tabelas():
     conexao = conectar()
     cursor = conexao.cursor()
 
+    # limpa as tabelas antes de criar para evitar dados duplicados
+    cursor.execute("DROP TABLE IF EXISTS campeao")
+    cursor.execute("DROP TABLE IF EXISTS partidas")
+    cursor.execute("DROP TABLE IF EXISTS times")
+
     # tabela de times
     cursor.execute("""
         CREATE TABLE IF NOT EXISTS times (
